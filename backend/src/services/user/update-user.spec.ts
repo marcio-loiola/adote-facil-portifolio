@@ -91,10 +91,12 @@ describe("UpdateUserService", () => {
     const result = await sut.execute(defaultParams);
     console.log(
       "DEBUG: Teste de sucesso do usuário atualizado sendo executado."
-    );
-    // Erro induzido para simular uma falha: o email esperado é diferente do que o serviço retornaria.
-    expect(result).toEqual(
-      Success.create({ ...updatedUser, email: "email-errado@mail.com" })
-    );
+    ); // Pode manter para depuração
+
+    // REMOVA A LINHA ABAIXO (ou comente-a)
+    // expect(result).toEqual(Success.create({ ...updatedUser, email:'email-errado@mail.com' }))
+
+    // DESCOMENTE A LINHA ORIGINAL ABAIXO
+    expect(result).toEqual(Success.create(updatedUser)); // Esta linha deve ser a ativa agora
   });
 });
