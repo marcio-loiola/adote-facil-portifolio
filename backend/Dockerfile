@@ -7,7 +7,7 @@ WORKDIR /app
 #INDUZINDO ERRO AQUI: Falha na cópia do arquivo package.json
 COPY package.json package-lock.json ./
 
-RUN npm instal
+RUN npm install
 
 COPY . .
 
