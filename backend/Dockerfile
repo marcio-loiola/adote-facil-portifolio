@@ -4,7 +4,8 @@ RUN apk add --no-cache openssl
 
 WORKDIR /app
 
-COPY package.json package-lock.json ./
+# INDUZINDO ERRO AQUI: Falha na cópia do arquivo package.json
+#COPY package.json package-lock.json ./
 
 RUN npm install
 
