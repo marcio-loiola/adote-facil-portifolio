@@ -75,8 +75,13 @@ O arquivo .env.example do backend já contém as variáveis usadas pelo Docker C
 As portas de execução do backend e frontend estão hardcoded no arquivo `docker-compose.yml`. O backend executa na porta 8080 e o frontend na porta 3000. É possível alterar estes valores, só tomando cuidado para refletir as alterações nas variáveis de ambiente das APIs.
 
 Para subir os containers, entre na pasta /backend e execute o comando:
+
 ```shell
 docker compose up
 ```
 
 Em seguida, basta acessar a url http://localhost:3000 para ter acesso à plataforma (caso tenha trocado a porta de execução do frontend, altere o 3000 para a porta no qual o frontend está executando).
+
+## Créditos
+
+Este projeto foi originalmente derivado do trabalho de ArthurEnrique15. A partir do fork inicial, foi reestruturado e evoluído para demonstrar conceitos de DevOps e desenvolvimento de software em nível de produção.
